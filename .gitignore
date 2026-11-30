@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and Spotify OAuth token caches
+.env
+.cache
+.cache-*
+token.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training data (download from Kaggle, see README)
+data/fer2013/
+data/kaggleSPOTIFY.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
