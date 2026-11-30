@@ -29,3 +29,9 @@ data/kaggleSPOTIFY.csv
 .idea/
 .DS_Store
 Thumbs.db
+
+# Web app
+node_modules/
+webapp/frontend/build/
+webapp/frontend/.env
+webapp/backend/db.sqlite3

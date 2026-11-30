@@ -1,0 +1,31 @@
+.login-page {
+  width: calc(100% - 150px);
+  min-height: 100vh;
+  border-radius: 30px;
+  background-color: #1f1f1f;
+  color: #c4d0e3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 40px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.login-btn {
+  border: none;
+  cursor: pointer;
+  width: 260px;
+  padding: 15px 0;
+  margin-top: 2rem;
+  background-color: #1db954;
+  border-radius: 50px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+}

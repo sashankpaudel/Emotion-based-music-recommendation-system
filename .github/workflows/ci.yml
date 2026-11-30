@@ -36,3 +36,27 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y libgl1
       - run: pip install -e ".[dev,model]"
       - run: pytest -q tests/test_emotion.py
+
+  webapp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: webapp/frontend/package-lock.json
+      - run: sudo apt-get update && sudo apt-get install -y libgl1
+      - run: pip install -e . -r webapp/backend/requirements.txt
+      - name: Backend tests
+        working-directory: webapp/backend
+        run: python manage.py check && python manage.py test api
+      - name: Frontend build
+        working-directory: webapp/frontend
+        run: npm ci && npm run build
+        env:
+          CI: true

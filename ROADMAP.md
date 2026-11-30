@@ -27,8 +27,11 @@ Tick the box in the same commit that completes it.
 - [ ] Add an offline evaluation: hold out some playlist songs and measure hit rate @ 20
 
 ## Week 4: app and polish
-- [ ] Build a Streamlit (or Gradio) web app: upload/take a photo → see emotion → see recommendations with album art
-- [ ] Deploy the app (Hugging Face Spaces or Streamlit Community Cloud) and link it in the README
+- [ ] Web app: upgrade from Create React App (deprecated) to Vite, and React 17 → 18
+- [ ] Web app: add frontend tests (React Testing Library) for the Mood page
+- [ ] Web app: show the face box and top-3 emotion probabilities on the snapshot
+- [ ] Web app: let users save recommendations as a new Spotify playlist
+- [ ] Deploy the web app (backend on Render/Railway/Fly.io, frontend on Netlify/Vercel) and link it in the README
 - [ ] Add a demo GIF and architecture diagram to the README
 - [ ] Add a Dockerfile
 - [ ] Enable Dependabot and pre-commit hooks (ruff, nbstripout for notebooks)

@@ -61,6 +61,10 @@ The first run opens a browser to log in to Spotify. The token is cached in `.cac
 
 > The dataset ends in 2020, so playlists of recent songs may have little overlap with it. The tool tells you if none of your songs are in the dataset.
 
+## Web app
+
+There is also a React + Django web app with webcam capture and optional Spotify login. See [webapp/README.md](webapp/README.md).
+
 ## Project layout
 
 ```
@@ -73,6 +77,7 @@ models/            trained model (architecture JSON + weights)
 data/              mood-labelled song dataset
 notebooks/         original research: training, mood classifier, experiments
 examples/          sample playlist for offline mode
+webapp/            React frontend + Django REST API
 tests/
 ```
 
